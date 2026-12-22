@@ -1,26 +1,26 @@
-Power of Two
-Platform: LeetCode
-Problem Number: 231
-Difficulty: Easy
-Topic: Basics, Bit Manipulation
-Language: Java
-Status: Solved
-Problem Link
+# 231. Power of Two
 
-Power of Two - LeetCode
+- **Platform:** LeetCode
+- **Difficulty:** Easy
+- **Topic:** Basics, Bit Manipulation
+- **Language:** Java
+- **Status:** Solved
 
-Approach
-A power of two is a positive integer that can be expressed as 2 raised to an integer power.
-Check whether the number is positive.
-Using the bit manipulation approach, a power of two has exactly one set bit in its binary representation.
-Check this using the expression n & (n - 1).
-Complexity Analysis
-Time Complexity: O(1)
-Space Complexity: O(1)
-Key Learning
+## 🔗 Problem Link
+[Power of Two](https://leetcode.com/problems/power-of-two/)
 
-Learned the binary representation of integers and how bitwise AND can be used to identify powers of two.
+## 💡 Approach
+1. Check whether the number is positive.
+2. A power of two has exactly one set bit in its binary representation.
+3. Use the bitwise expression `n & (n - 1)` to check this condition.
+4. If the result is zero and the number is positive, it is a power of two.
 
-Solution
+## ⏱️ Complexity Analysis
+- **Time Complexity:** O(1)
+- **Space Complexity:** O(1)
 
-View Java Solution
+## 📚 Key Learning
+Learned binary representation and how bitwise AND can be used to identify powers of two.
+
+## 💻 Solution
+[View Java Solution](Solution.java)

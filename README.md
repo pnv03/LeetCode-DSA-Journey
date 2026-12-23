@@ -22,31 +22,31 @@ Solve **180+ curated DSA problems**, understand problem-solving patterns, and pr
 
 ## 📊 Progress Tracker
 
-| Topic | Total Problems | Solved |
-|:---|:---:|:---:|
-| Basics | 7 | 7 |
-| Arrays & Strings | 35 | 0 |
-| Sorting & Searching | 15 | 0 |
-| Math & Geometry | 7 | 0 |
-| Linked List | 18 | 0 |
-| Stack | 10 | 0 |
-| Intervals | 4 | 0 |
-| Recursion & Backtracking | 12 | 0 |
-| Trees | 23 | 0 |
-| Dynamic Programming | 12 | 0 |
-| Graphs | 21 | 0 |
-| Bit Manipulation | 7 | 0 |
-| Trie | 3 | 0 |
-| Fenwick Tree | 6 | 0 |
-| **Total** | **180** | **7** |
+| Topic                    | Total Problems | Solved |
+| :----------------------- | :------------: | :----: |
+| Basics                   |       7        |   7    |
+| Arrays & Strings         |       35       |   2    |
+| Sorting & Searching      |       15       |   0    |
+| Math & Geometry          |       7        |   0    |
+| Linked List              |       18       |   0    |
+| Stack                    |       10       |   0    |
+| Intervals                |       4        |   0    |
+| Recursion & Backtracking |       12       |   0    |
+| Trees                    |       23       |   0    |
+| Dynamic Programming      |       12       |   0    |
+| Graphs                   |       21       |   0    |
+| Bit Manipulation         |       7        |   0    |
+| Trie                     |       3        |   0    |
+| Fenwick Tree             |       6        |   0    |
+| **Total**                |    **180**     | **9**  |
 
 ---
 
 ## 📈 Overall Progress
 
-**7 / 180 problems completed**
+**9 / 180 problems completed**
 
-**Progress: 3.9%**
+**Progress: 5.0%**
 
 ---
 

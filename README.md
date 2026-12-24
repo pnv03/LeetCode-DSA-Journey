@@ -25,7 +25,7 @@ Solve **180+ curated DSA problems**, understand problem-solving patterns, and pr
 | Topic                    | Total Problems | Solved |
 | :----------------------- | :------------: | :----: |
 | Basics                   |       7        |   7    |
-| Arrays & Strings         |       35       |   2    |
+| Arrays & Strings         |       35       |   4    |
 | Sorting & Searching      |       15       |   0    |
 | Math & Geometry          |       7        |   0    |
 | Linked List              |       18       |   0    |
@@ -38,15 +38,15 @@ Solve **180+ curated DSA problems**, understand problem-solving patterns, and pr
 | Bit Manipulation         |       7        |   0    |
 | Trie                     |       3        |   0    |
 | Fenwick Tree             |       6        |   0    |
-| **Total**                |    **180**     | **9**  |
+| **Total**                |    **180**     | **11** |
 
 ---
 
 ## 📈 Overall Progress
 
-**9 / 180 problems completed**
+**11 / 180 problems completed**
 
-**Progress: 5.0%**
+**Progress: 6.11%**
 
 ---
 
